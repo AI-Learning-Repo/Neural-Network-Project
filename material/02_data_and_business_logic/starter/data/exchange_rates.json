@@ -1,0 +1,14 @@
+[
+  {
+    "source": "GBP",
+    "target": "EUR",
+    "rate": "1.20",
+    "version": "simulated-v1"
+  },
+  {
+    "source": "EUR",
+    "target": "EUR",
+    "rate": "1.00",
+    "version": "simulated-v1"
+  }
+]

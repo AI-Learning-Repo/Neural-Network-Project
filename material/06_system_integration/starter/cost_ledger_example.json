@@ -1,0 +1,57 @@
+{
+  "example_only": true,
+  "entries": [
+    {
+      "option_id": "F1",
+      "source_agent": "flight",
+      "task_id": "ILLUSTRATIVE_ONLY",
+      "original_minor": 44000,
+      "currency": "EUR",
+      "rate": "1.00",
+      "eur_minor": 44000,
+      "unit_price_minor": 22000,
+      "unit": "return_per_person",
+      "quantity": 2
+    },
+    {
+      "option_id": "H1",
+      "source_agent": "hotel",
+      "task_id": "ILLUSTRATIVE_ONLY",
+      "original_minor": 37500,
+      "currency": "GBP",
+      "rate": "1.20",
+      "eur_minor": 45000,
+      "unit_price_minor": 12500,
+      "unit": "per_room_per_night",
+      "quantity": 3
+    },
+    {
+      "option_id": "T1",
+      "source_agent": "tours",
+      "task_id": "ILLUSTRATIVE_ONLY",
+      "original_minor": 10000,
+      "currency": "GBP",
+      "rate": "1.20",
+      "eur_minor": 12000,
+      "unit_price_minor": 5000,
+      "unit": "per_person",
+      "quantity": 2
+    },
+    {
+      "option_id": "T2",
+      "source_agent": "tours",
+      "task_id": "ILLUSTRATIVE_ONLY",
+      "original_minor": 7500,
+      "currency": "GBP",
+      "rate": "1.20",
+      "eur_minor": 9000,
+      "unit_price_minor": 7500,
+      "unit": "per_group",
+      "quantity": 1
+    }
+  ],
+  "conversion_task_id": "ILLUSTRATIVE_ONLY",
+  "total_eur_minor": 110000,
+  "budget_eur_minor": 150000,
+  "remaining_eur_minor": 40000
+}

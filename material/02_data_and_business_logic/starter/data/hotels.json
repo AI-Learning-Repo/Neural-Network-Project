@@ -1,0 +1,46 @@
+[
+  {
+    "id": "H1",
+    "destination": "London",
+    "available_from": "2027-03-15",
+    "available_until": "2027-03-18",
+    "rooms": 3,
+    "capacity": 2,
+    "nightly_minor": 12500,
+    "currency": "GBP",
+    "unit": "per_room_per_night"
+  },
+  {
+    "id": "H2",
+    "destination": "London",
+    "available_from": "2027-03-15",
+    "available_until": "2027-03-18",
+    "rooms": 4,
+    "capacity": 2,
+    "nightly_minor": 10000,
+    "currency": "GBP",
+    "unit": "per_room_per_night"
+  },
+  {
+    "id": "H3",
+    "destination": "London",
+    "available_from": "2027-03-15",
+    "available_until": "2027-03-18",
+    "rooms": 0,
+    "capacity": 2,
+    "nightly_minor": 5000,
+    "currency": "GBP",
+    "unit": "per_room_per_night"
+  },
+  {
+    "id": "H4",
+    "destination": "London",
+    "available_from": "2027-03-15",
+    "available_until": "2027-03-18",
+    "rooms": 2,
+    "capacity": 2,
+    "nightly_minor": 20000,
+    "currency": "GBP",
+    "unit": "per_room_per_night"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "origin": "Helsinki",
+  "destination": "London",
+  "departure_date": "2027-03-15",
+  "return_date": "2027-03-18",
+  "adults": 2,
+  "nights": 3,
+  "budget_minor": 150000,
+  "currency": "EUR",
+  "preferences": [
+    "museum",
+    "sightseeing"
+  ],
+  "min_activities": 2,
+  "simulated": true
+}

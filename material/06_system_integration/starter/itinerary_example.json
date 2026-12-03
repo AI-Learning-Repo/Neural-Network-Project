@@ -1,0 +1,50 @@
+{
+  "example_only": true,
+  "request": {
+    "origin": "Helsinki",
+    "destination": "London",
+    "departure_date": "2027-03-15",
+    "return_date": "2027-03-18",
+    "adults": 2,
+    "nights": 3,
+    "budget_minor": 150000,
+    "currency": "EUR",
+    "preferences": [
+      "museum",
+      "sightseeing"
+    ],
+    "min_activities": 2,
+    "simulated": true
+  },
+  "flight": "F1",
+  "hotel": "H1",
+  "activities": [
+    "T1",
+    "T2"
+  ],
+  "days": [
+    {
+      "date": "2027-03-15",
+      "plan": "Arrive and check in"
+    },
+    {
+      "date": "2027-03-16",
+      "plan": "T1 museum tour 10:00–12:00"
+    },
+    {
+      "date": "2027-03-17",
+      "plan": "T2 sightseeing 14:00–16:00"
+    },
+    {
+      "date": "2027-03-18",
+      "plan": "Check out and depart at 18:00"
+    }
+  ],
+  "cost_ledger": "cost_ledger_example.json",
+  "excluded": [
+    "meals",
+    "local transport",
+    "insurance"
+  ],
+  "bookings_made": false
+}

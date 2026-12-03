@@ -1,0 +1,41 @@
+[
+  {
+    "id": "F1",
+    "origin": "Helsinki",
+    "destination": "London",
+    "out_depart": "2027-03-15T08:00:00+02:00",
+    "out_arrive": "2027-03-15T09:10:00+00:00",
+    "return_depart": "2027-03-18T18:00:00+00:00",
+    "return_arrive": "2027-03-18T23:00:00+02:00",
+    "seats": 8,
+    "fare_minor": 22000,
+    "currency": "EUR",
+    "unit": "return_per_person"
+  },
+  {
+    "id": "F2",
+    "origin": "Helsinki",
+    "destination": "London",
+    "out_depart": "2027-03-15T10:00:00+02:00",
+    "out_arrive": "2027-03-15T11:10:00+00:00",
+    "return_depart": "2027-03-18T16:00:00+00:00",
+    "return_arrive": "2027-03-18T21:00:00+02:00",
+    "seats": 4,
+    "fare_minor": 16000,
+    "currency": "EUR",
+    "unit": "return_per_person"
+  },
+  {
+    "id": "F3",
+    "origin": "Helsinki",
+    "destination": "London",
+    "out_depart": "2027-03-15T08:00:00+02:00",
+    "out_arrive": "2027-03-15T09:10:00+00:00",
+    "return_depart": "2027-03-18T18:00:00+00:00",
+    "return_arrive": "2027-03-18T23:00:00+02:00",
+    "seats": 1,
+    "fare_minor": 9000,
+    "currency": "EUR",
+    "unit": "return_per_person"
+  }
+]

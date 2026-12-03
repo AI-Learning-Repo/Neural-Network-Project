@@ -1,0 +1,62 @@
+[
+  {
+    "id": "T1",
+    "destination": "London",
+    "name": "Simulated museum tour",
+    "category": "museum",
+    "start": "2027-03-16T10:00:00+00:00",
+    "end": "2027-03-16T12:00:00+00:00",
+    "places": 10,
+    "price_minor": 5000,
+    "currency": "GBP",
+    "unit": "per_person"
+  },
+  {
+    "id": "T2",
+    "destination": "London",
+    "name": "Simulated sightseeing walk",
+    "category": "sightseeing",
+    "start": "2027-03-17T14:00:00+00:00",
+    "end": "2027-03-17T16:00:00+00:00",
+    "places": 10,
+    "price_minor": 7500,
+    "currency": "GBP",
+    "unit": "per_group"
+  },
+  {
+    "id": "T3",
+    "destination": "London",
+    "name": "Simulated gallery visit",
+    "category": "museum",
+    "start": "2027-03-16T14:00:00+00:00",
+    "end": "2027-03-16T15:00:00+00:00",
+    "places": 8,
+    "price_minor": 1000,
+    "currency": "GBP",
+    "unit": "per_person"
+  },
+  {
+    "id": "T4",
+    "destination": "London",
+    "name": "Simulated city walk",
+    "category": "sightseeing",
+    "start": "2027-03-17T10:00:00+00:00",
+    "end": "2027-03-17T11:00:00+00:00",
+    "places": 8,
+    "price_minor": 1500,
+    "currency": "GBP",
+    "unit": "per_person"
+  },
+  {
+    "id": "T5",
+    "destination": "London",
+    "name": "Sold-out tour",
+    "category": "museum",
+    "start": "2027-03-16T10:00:00+00:00",
+    "end": "2027-03-16T12:00:00+00:00",
+    "places": 0,
+    "price_minor": 100,
+    "currency": "GBP",
+    "unit": "per_person"
+  }
+]

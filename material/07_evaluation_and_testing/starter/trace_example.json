@@ -1,0 +1,14 @@
+[
+  {
+    "example_only": true,
+    "run_id": "example",
+    "event": "a2a_result",
+    "agent": "flight",
+    "task_id": "ILLUSTRATIVE_ONLY",
+    "state": "TASK_STATE_COMPLETED",
+    "option_ids": [
+      "F1"
+    ],
+    "duration_seconds": 0.5
+  }
+]

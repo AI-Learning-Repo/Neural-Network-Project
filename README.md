@@ -1,141 +1,294 @@
 # Coding Marathon 3 — Build a Travel Concierge
 
-## Your challenge
+## 1. What is the coding marathon about?
 
-Work in groups to build an AI application that plans an international trip.
+In this coding marathon, you will work in groups to build an AI application that plans an international trip.
 
-Your application uses specialist agents to find flights, hotels, currency exchange rates and local activities. A Travel Concierge coordinates these agents and creates a travel plan within the user's budget.
+Your application will:
 
-This is an open coding challenge. There is no single correct solution.
+- Understand the user's travel request.
+- Find suitable flights, hotels and activities.
+- Convert currencies.
+- Calculate travel costs.
+- Create a travel plan within the user's budget.
 
-## The travel scenario
+The main goal is to bring together the technologies you have learned during the course and use them in one working application.
 
-Plan a trip with the following requirements:
+## 2. What is provided to you?
 
-| Requirement | Value |
+You are given starter materials to help you build your application.
+
+You are not given a complete solution.
+
+| Material | Purpose |
 |---|---|
-| From | Helsinki |
-| To | London |
-| Travelers | 2 adults |
-| Duration | 4 days / 3 nights |
-| Total budget | €1,500 |
-| Interests | Museums and sightseeing |
-| Activities | At least 2 |
+| Main README | Explains the challenge, working time and expectations. |
+| Nine development phases | Guide you through the project. |
+| Diagrams | Help you understand the architecture and technologies. |
+| Simulated travel data | Provides flights, hotels, activities and exchange rates. |
+| SQLite schema and seed script | Helps you create the database. |
+| MCP starter code | Shows how an MCP client and server communicate. |
+| A2A starter code | Shows how to build and communicate with independent agents. |
+| Deep Agents starter code | Shows how to use models, tools and internal subagents. |
+| Integration examples | Show possible travel plans and cost calculations. |
+| Evaluation scenarios | Help you test your application. |
+| Security scenarios | Help you test your application's security. |
+| Documentation templates | Help you explain and submit your work. |
+| Additional resources | Help you choose models, frameworks and implementation approaches. |
 
-Use the supplied simulated data and travel dates. Do not make real bookings or payments.
+You can reuse code from earlier course activities.
 
-## What you will build
+You are encouraged to use LLMs throughout the coding marathon.
 
-The full project brings together the following course technologies:
+The starter code is not a complete solution. You need to adapt it, implement the missing features, install any missing libraries and test your code.
 
-- SQLite database and Python business logic
-- Direct tools
-- MCP server and client
-- Four independent A2A specialist agents
-- Travel Concierge using Deep Agents
-- Internal subagents
-- Evaluation and testing
-- Security and error handling
+## 3. What are you going to build?
+
+You will build a Travel Concierge that works with several agents and tools to create a travel plan.
+
+The following diagram shows one possible architecture.
+
+![Travel Concierge architecture](./coding-marathon/img/phase01-architecture.svg)
+
+### Main components
+
+| Component | Responsibility |
+|---|---|
+| Travel Concierge | Understand the request and coordinate the agents. |
+| Flight Agent | Find suitable return flights. |
+| Hotel Agent | Find available hotels. |
+| Currency Agent | Convert prices between currencies. |
+| Local Tours Agent | Find suitable activities. |
+| Internal subagent | Perform a task given by the Travel Concierge, such as reviewing the travel plan. |
+| Direct tools | Perform calculations and other Python operations. |
+| MCP server and client | Give agents access to tools and data. |
+| SQLite database | Store travel information. |
 
 Your group decides how to design and connect these components.
 
-A simple solution that works is better than a complex solution that does not work.
+You do not need an LLM inside every agent. For example, the Currency Agent can use ordinary Python functions.
 
-## System architecture
+The diagram shows one possible design, not a required solution.
 
-The following diagram shows one possible architecture for the Travel Concierge. Use Deep Agents for the Travel Concierge and its internal subagents. Your group decides how to organize and connect the components.
+## 4. What will you do during the nine phases?
 
-The Travel Concierge uses an LLM to understand the user's request, coordinate specialist agents and create a travel plan.
+### Phase 01 — Architecture and Design
 
-The specialist agents provide travel information through A2A. Python functions handle database searches and cost calculations. MCP provides access to tools and data.
+Design your application. Choose your models and frameworks. Decide what each agent will do and how the components will communicate.
 
-![System architecture — Centralized intelligence](./material/img/phase01-architecture.svg)
+### Phase 02 — Data and Business Logic
 
-This is an example of centralized intelligence. The main intelligence is in the Travel Concierge, while the specialist agents can use ordinary Python functions.
+Create the SQLite database using the supplied data.
 
-Your group can choose a different architecture. You can also use LLMs inside the specialist agents if needed.
+Build Python functions to search for flights, hotels and activities, convert currencies and calculate costs.
 
-Choose a simple design that meets your requirements.
+### Phase 03 — MCP Integration
 
-## Working time
+Build an MCP server with a useful travel tool.
 
-You have 5.5 hours in class and a maximum of 5 additional hours per student after class.
+Connect an MCP client to the server and use the tool in your application.
 
-| Time | Suggested activity |
+### Phase 04 — A2A Specialist Agents
+
+Build four independent specialist agents.
+
+Give each agent its own Agent Card, skills and HTTP endpoint.
+
+Test each agent using an A2A client.
+
+### Phase 05 — Intelligent Orchestration
+
+Build the Travel Concierge using Deep Agents.
+
+Give it direct tools, an internal subagent and tools to discover and communicate with remote A2A agents.
+
+### Phase 06 — System Integration
+
+Connect all the components.
+
+Create a complete travel plan, check dates and availability, calculate costs and find cheaper options when needed.
+
+### Phase 07 — Evaluation and Testing
+
+Test your application.
+
+Check both the final travel plan and the steps taken by the agents.
+
+### Phase 08 — Security and Reliability
+
+Protect your application from unsafe requests, prompt injection, SQL injection, unauthorized access and service failures.
+
+### Phase 09 — Demonstration and Submission
+
+Demonstrate your application, explain your design choices, present your test results and provide instructions for running your project.
+
+## 5. What should the final application do?
+
+Imagine that a user sends the following request:
+
+> Plan a four-day trip from Helsinki to London for two adults.
+>
+> My budget is €1,500. Include return flights, three nights in a hotel and at least two activities.
+>
+> We are interested in museums and sightseeing.
+
+Your Travel Concierge should contact the specialist agents, check availability, convert prices to euros and create a travel plan.
+
+Using the supplied simulated data, one possible result is:
+
+### Helsinki to London
+
+15–18 March 2027 — 2 adults — 3 nights
+
+| Item | Cost |
+|---|---:|
+| Return flights | €440 |
+| Hotel | €450 |
+| Activity 1 | €120 |
+| Activity 2 | €90 |
+| **Total cost** | **€1,100** |
+| **Remaining budget** | **€400** |
+
+These prices are based on simulated travel data. No real bookings are made.
+
+### What happens if the budget changes?
+
+| Budget | Expected behavior |
 |---|---|
-| 09:30–10:00 | Plan the architecture and divide the work |
-| 10:00–12:00 | Data, MCP and A2A agents |
-| 12:00–13:00 | Lunch |
-| 13:00–14:30 | A2A agents and Travel Concierge |
-| 14:30–15:30 | Integration, testing and security |
-| 15:30–16:00 | Review progress and plan remaining work |
+| €1,500 | Find a suitable travel plan. |
+| €800 | If the first plan is too expensive, find cheaper options and calculate the total again. |
+| €100 | Explain that no suitable travel plan is available. |
 
-You do not need to complete every detail of the full project.
+Your application should not invent prices or travel options.
 
-If you run out of time, simplify your solution or postpone selected features. Explain your decisions and limitations. Show practical use of the main course technologies.
+## 6. How will you test your application?
 
-## Using AI
+You are given two groups of test scenarios.
 
-You are encouraged to use LLMs to:
+| Tests | Purpose |
+|---|---|
+| E01–E14 — Evaluation tests | Check that your application works correctly. |
+| S01–S10 — Security tests | Check that your application handles unsafe requests and failures safely. |
 
-- Explore design ideas.
-- Set up your development environment.
-- Generate and improve code.
-- Find and fix errors.
-- Create tests and documentation.
+E stands for Evaluation.
 
-You must understand, review and test the code you submit.
+S stands for Security.
 
-You can reuse code from earlier course activities. Paid models and additional frameworks are not required.
+You will use two types of evaluation.
 
-## Development phases
+### Outcome evaluation
 
-1. Architecture and design
-2. Data and business logic
-3. MCP integration
-4. A2A specialist agents
-5. Intelligent orchestration
-6. System integration
-7. Evaluation and testing
-8. Security and reliability
-9. Demonstration and submission
+Is the final answer correct?
 
-Each phase includes tasks, starter materials and a checkpoint. Your group can work on several phases in parallel.
+For example:
 
-Start testing and thinking about security early.
+- Are the travel dates correct?
+- Are the selected options available?
+- Is the total cost correct?
+- Is the trip within budget?
 
-## How to get started
+### Trajectory evaluation
 
-Start by building the simplest version of your application that works from beginning to end.
+Did the agent take the correct steps to produce the answer?
 
-Do not try to implement every feature at once.
+For example:
+
+- Did the Travel Concierge contact the correct agents?
+- Did it actually call the Currency Agent?
+- Did it use the returned information?
+- Did it use the correct tools?
+
+A correct final answer does not always mean that the application works correctly.
+
+You need to check both the answer and the agent's actions.
+
+## 7. How should you start?
+
+Build the simplest working application first.
+
+Do not try to build every feature at once.
+
+![Build a simple working application first](./coding-marathon/img/build-simple-first.svg)
 
 One possible approach is to:
 
-1. Prepare the SQLite database and Python functions.
+1. Create the SQLite database and Python functions.
 2. Build and test the four specialist agents.
-3. Connect the Travel Concierge to the specialist agents.
-4. Generate a simple travel plan using the supplied data.
-5. Add MCP integration and internal subagents.
-6. Improve travel planning, budget revision and error handling.
+3. Connect the Travel Concierge to the agents.
+4. Generate your first working travel plan.
+5. Add MCP and internal subagents.
+6. Add budget revision and error handling.
 7. Test and document your application.
-
-![Build a simple working application first](./material/img/build-simple-first.svg)
-
-Start with one successful travel request. Once it works, add more features and test them.
 
 Your group can work on different components at the same time.
 
-Test your code and consider security throughout development. Do not leave all testing until the end.
+Start with one successful travel request. Once it works, add more features.
 
-A simple working application is a better starting point than several advanced components that do not work together.
+Test your code and consider security throughout development.
 
-## What to submit
+A simple solution that works is better than a complex solution that does not work.
 
-Submit your project code, setup instructions, final travel plan, architecture decisions, test results and security evidence.
+## 8. How much freedom do you have?
 
-Explain what works, what does not work and what you decided not to implement.
+Your group decides:
 
-Your assessment is based on your understanding, design decisions, working implementation and evidence. Extra complexity does not earn extra marks.
+- How to design the application.
+- Which models and frameworks to use.
+- How to connect the agents and tools.
+- How to divide the work.
+- How to test the application.
 
-See Phase 09 for the assessment criteria.
+You are encouraged to use AI to explore ideas, generate code, understand errors, fix problems and write tests.
+
+You must understand, review and test the code you submit.
+
+### Working time
+
+| Activity | Time |
+|---|---|
+| Working in class | 5.5 hours |
+| Additional work after class | Maximum 5 hours per student |
+
+You do not need to complete every detail of the full project.
+
+If you run out of time, simplify your solution or postpone selected features.
+
+Explain your decisions and limitations. Show practical use of the main course technologies.
+
+## 9. What will you submit?
+
+Your submission should include:
+
+- Source code.
+- Architecture diagram and design decisions.
+- SQLite database setup and simulated data.
+- Installation and execution instructions.
+- Final Helsinki–London travel plan and cost calculations.
+- Evaluation test results.
+- Security test results.
+- Evidence from actual agent and tool calls.
+- An explanation of what works and what is incomplete.
+
+You can combine your documentation into one project README and supporting test reports.
+
+You do not need to write the same information in several documents.
+
+## 10. What is the main learning objective?
+
+Travel planning is the example we use to learn how to build a complete AI agent application.
+
+During this coding marathon, you will learn how to:
+
+- Design an AI application.
+- Choose suitable models and frameworks.
+- Connect agents to tools and databases.
+- Connect independent agents using A2A.
+- Use MCP and internal subagents.
+- Coordinate agents to solve a problem.
+- Evaluate agent behavior and results.
+- Protect an AI application.
+- Use AI to help you develop software.
+
+We provide the building blocks.
+
+Your group decides how to connect them, implements the missing parts, tests the application and explains its decisions.

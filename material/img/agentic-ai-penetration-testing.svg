@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Agentic AI penetration testing</title><desc id="desc">Three security perspectives on agentic penetration testing frameworks.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker></defs>
+<rect width="1000" height="470" rx="16" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#172b42">
+<rect x="250" y="24" width="500" height="115" rx="12" fill="#edf2f7" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="59" font-size="25" font-weight="bold">Agentic AI penetration testing</text><text x="500" y="88" font-size="19">ARTEX · Cairn</text><text x="500" y="113" font-size="16" fill="#475569">Dual-use technology</text>
+<g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"><path d="M500 139 V168 H175 V199"/><path d="M500 139 V199"/><path d="M500 168 H825 V199"/></g>
+<g><rect x="25" y="207" width="300" height="203" rx="12" fill="#eff6ff" stroke="#527ba7" stroke-width="2"/><rect x="350" y="207" width="300" height="203" rx="12" fill="#ecf7f3" stroke="#478477" stroke-width="2"/><rect x="675" y="207" width="300" height="203" rx="12" fill="#fff5e9" stroke="#ad7946" stroke-width="2"/></g>
+<g font-size="23" font-weight="bold"><text x="175" y="245">Security of AI</text><text x="500" y="245">Security with AI</text><text x="825" y="245">Security from AI</text></g>
+<g stroke="#94a3b8"><path d="M45 262 H305"/><path d="M370 262 H630"/><path d="M695 262 H955"/></g>
+<g font-size="18"><text x="175" y="292">Protect the AI security</text><text x="175" y="315">tool itself.</text><text x="500" y="292">Use AI to identify</text><text x="500" y="315">security weaknesses.</text><text x="825" y="292">Protect systems from</text><text x="825" y="315">AI-assisted attacks.</text></g>
+<g font-size="16" fill="#475569"><text x="175" y="357">Agent security, isolation</text><text x="175" y="378">and permissions</text><text x="500" y="357">Authorised</text><text x="500" y="378">penetration testing</text><text x="825" y="357">Threat detection</text><text x="825" y="378">and prevention</text><text x="500" y="444">Based on Bruce Schneier’s three areas of AI security.</text></g>
+</g></svg>

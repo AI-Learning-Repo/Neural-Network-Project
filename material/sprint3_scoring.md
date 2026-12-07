@@ -9,7 +9,6 @@ Complete both roles during the session:
 - **Presenter:** Explain and demonstrate the project you represent, including what worked, what did not work, and what was learned.
 - **Active listener:** Ask substantive technical questions, take notes, and identify ideas to bring back to your original project team.
 
-A well-explained limitation or failed experiment is useful evidence of technical understanding. The Jigsaw is a learning activity as well as a competition.
 
 ## 2. How the in-class Jigsaw will work
 
@@ -18,7 +17,7 @@ A well-explained limitation or failed experiment is useful evidence of technical
 3. **Present and discuss:** Present your Sprint 3 work and answer technical questions. Ask at least one substantive technical question during the session.
 4. **Complete the collaborative task:** Before wrapping up your Jigsaw group, agree on **one interesting technical integration, one evaluation or testing lesson, one technical limitation, and one improvement worth adopting**. Keep an individual copy of all four findings.
 5. **Vote via the Zoom poll:** When the Jigsaw discussions finish, join the class Zoom session (keep your microphone muted and audio off to prevent feedback) and answer the two poll questions below. Check every selection against your recorded Jigsaw group list before submitting.
-6. **Results and showcase:** The **normalized group scores** are calculated. The leading three groups may give a short presentation to the whole class if time allows.
+6. **Results and showcase:** The **normalized group scores** are calculated. The leading three groups may give a short presentation to the whole class.
 
 
 **During presentations and technical defenses, explain the project independently; do not use live AI assistance.**
